@@ -263,6 +263,17 @@
       "article_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XTnVRZGJIVzN1MTFiX0EyUVRVejVEa3AwdjNKaklRaUk0d3dlMllUVWx4aGg4aEpkYzU0cHhLVnViOElOM0hzUHJkUHA0b1FMQXpiY0NmcmdmbEJTNEsteVNybw?oc=5",
       "used_fallback": false,
       "message": "Biotech company, Insmed, was acquired by Pharmaceutical company, Sanofi, for $41 billion. Tap to read more."
+    },
+    {
+      "sent_at_et": "2026-11-28T22:01:03-05:00",
+      "deal_key": "zscaler|crowdstrike",
+      "target_name": "Zscaler",
+      "acquirer_name": "CrowdStrike",
+      "amount_usd_millions": 43900.0,
+      "announced_date": "2026-11-23",
+      "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQekFodWNTV2dTaVZ6VDJScmUybjJ3QXRURFJjeVNtQVBmOEJkYUZTNnFlMnNKalRWdFdXOWVwTjg1TFU3THJIOU9hSXNtSXZCczVaT0xDYnNKUEJUYXFXbVpTUkhTNWRFb3VIa1RDcHdOMzB4ZVV4cTZ6STBQZ2RWLWNPT2U1RGRHYjIxNEZ1QlFXQXZJMDhJeHdDLUFUc2tSUjJoejc1dGhzTWtkUS1Hb3V1V1hKbXplV3J2Zw?oc=5",
+      "used_fallback": false,
+      "message": "Cybersecurity company, Zscaler, was acquired by Cybersecurity company, CrowdStrike, for $43.9 billion. Tap to read more."
     }
   ],
   "re_sent": [
@@ -499,7 +510,10 @@
     "hyatt place hyatt house downtown tampa|tampa",
     "fidi office building|new york",
     "gateway shopping district|fort lauderdale",
-    "2748 grant ave|philadelphia"
+    "2748 grant ave|philadelphia",
+    "tampa waterfront office building|tampa",
+    "los angeles luxury estate|los angeles",
+    "austin metro apartment community|austin"
   ],
   "skipped": [],
   "quiet_days": 0
