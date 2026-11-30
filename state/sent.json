@@ -274,6 +274,17 @@
       "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQekFodWNTV2dTaVZ6VDJScmUybjJ3QXRURFJjeVNtQVBmOEJkYUZTNnFlMnNKalRWdFdXOWVwTjg1TFU3THJIOU9hSXNtSXZCczVaT0xDYnNKUEJUYXFXbVpTUkhTNWRFb3VIa1RDcHdOMzB4ZVV4cTZ6STBQZ2RWLWNPT2U1RGRHYjIxNEZ1QlFXQXZJMDhJeHdDLUFUc2tSUjJoejc1dGhzTWtkUS1Hb3V1V1hKbXplV3J2Zw?oc=5",
       "used_fallback": false,
       "message": "Cybersecurity company, Zscaler, was acquired by Cybersecurity company, CrowdStrike, for $43.9 billion. Tap to read more."
+    },
+    {
+      "sent_at_et": "2026-11-29T22:21:24-05:00",
+      "deal_key": "axiota animal health|virbac",
+      "target_name": "Axiota Animal Health",
+      "acquirer_name": "Virbac",
+      "amount_usd_millions": 315.0,
+      "announced_date": "2026-11-28",
+      "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazVyMW9DRVpxdUl3TEV0N291NW1nMlIxaTZUc2VpZUtpdkRuZkkxYjZUOUJSSl9IY3BaSk4zN0hkS3pjZWt2U2czWXlhQWgtdVA1dXRJd3p3ajdrN0xqYTFzYXJQSUx1bEFaeDNpS2RwUU1NZjR4SU90X0dwaUR4MnZDY0ZJeU9WcUF6ZDdKZFdiOE1NdkwzOW5MSzJvTllUSWtnTVRWS05KMXI0SXBXRg?oc=5",
+      "used_fallback": false,
+      "message": "Animal-Health company, Axiota Animal Health, was acquired by Veterinary company, Virbac, for $315 million. Tap to read more."
     }
   ],
   "re_sent": [
