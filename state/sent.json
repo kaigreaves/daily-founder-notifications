@@ -285,6 +285,17 @@
       "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazVyMW9DRVpxdUl3TEV0N291NW1nMlIxaTZUc2VpZUtpdkRuZkkxYjZUOUJSSl9IY3BaSk4zN0hkS3pjZWt2U2czWXlhQWgtdVA1dXRJd3p3ajdrN0xqYTFzYXJQSUx1bEFaeDNpS2RwUU1NZjR4SU90X0dwaUR4MnZDY0ZJeU9WcUF6ZDdKZFdiOE1NdkwzOW5MSzJvTllUSWtnTVRWS05KMXI0SXBXRg?oc=5",
       "used_fallback": false,
       "message": "Animal-Health company, Axiota Animal Health, was acquired by Veterinary company, Virbac, for $315 million. Tap to read more."
+    },
+    {
+      "sent_at_et": "2026-12-05T22:08:16-05:00",
+      "deal_key": "capital power|apollo and cpp investments",
+      "target_name": "Capital Power",
+      "acquirer_name": "Apollo and CPP Investments",
+      "amount_usd_millions": 9800.0,
+      "announced_date": "2026-12-03",
+      "article_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQnN1bG9uLVhfeGNPbDhrRWVDQlQya2lYSmZ0RHRhclNmbEtGZDJMdF9ldUxTQWhFd3I5VlRTZU14YWJKWFZqNlhFenh2M2JuamRGbTc4anhYZGhlT2ctaVpvalg0T2E1WXJVTE9ZQlhTanNLc3hfaWtaX3N6SG9Pd25rTGRGSTFhZkJIag?oc=5",
+      "used_fallback": false,
+      "message": "Energy company, Capital Power, was acquired by Private-equity company, Apollo and CPP Investments, for $9.8 billion. Tap to read more."
     }
   ],
   "re_sent": [
@@ -527,7 +538,10 @@
     "austin metro apartment community|austin",
     "16 dupont street|brooklyn",
     "8 accent inns and hotel zeds portfolio|victoria",
-    "amazon houston warehouse|houston"
+    "amazon houston warehouse|houston",
+    "221 main street|san francisco",
+    "bancroft lofts|framingham",
+    "owl apartments|seattle"
   ],
   "skipped": [],
   "quiet_days": 0
