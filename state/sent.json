@@ -296,6 +296,17 @@
       "article_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQnN1bG9uLVhfeGNPbDhrRWVDQlQya2lYSmZ0RHRhclNmbEtGZDJMdF9ldUxTQWhFd3I5VlRTZU14YWJKWFZqNlhFenh2M2JuamRGbTc4anhYZGhlT2ctaVpvalg0T2E1WXJVTE9ZQlhTanNLc3hfaWtaX3N6SG9Pd25rTGRGSTFhZkJIag?oc=5",
       "used_fallback": false,
       "message": "Energy company, Capital Power, was acquired by Private-equity company, Apollo and CPP Investments, for $9.8 billion. Tap to read more."
+    },
+    {
+      "sent_at_et": "2026-12-17T20:32:33-05:00",
+      "deal_key": "jetro restaurant depot|sysco",
+      "target_name": "Jetro Restaurant Depot",
+      "acquirer_name": "Sysco",
+      "amount_usd_millions": 29100.0,
+      "announced_date": "2026-12-16",
+      "article_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVdIdXpnbXVreDdXWmk3cW4wZVBBUnlTd2lKNEo4dVdrYThudVNpSnNMNkVPRGhCYkVwZUtIR0xVNVFlNkI0SWlHMmZ0UmNVRTU3WE5SSENnMUxhU0J1Y0Y2ZXJQZFpQZ1dyUEdTV3FZek1YOUotWlhwT3J2RmVreGZLNV9JRmRabHhjcHVZc2YwaENVY3RFd1YzRExqNjJfUU5zakN5VDlOVmRzR0p2ZzE3NHFyN19XOWR6aVNWNWNkdw?oc=5",
+      "used_fallback": false,
+      "message": "Wholesale company, Jetro Restaurant Depot, was acquired by Food-distribution company, Sysco, for $29.1 billion. Tap to read more."
     }
   ],
   "re_sent": [
@@ -547,7 +558,10 @@
     "4 building inland empire industrial portfolio|inland empire",
     "phoenix hospital|phoenix",
     "block 162|denver",
-    "back bay office building|boston"
+    "back bay office building|boston",
+    "660 12th avenue|new york",
+    "riverchase galleria|hoover",
+    "las vegas business park|las vegas"
   ],
   "skipped": [],
   "quiet_days": 0
