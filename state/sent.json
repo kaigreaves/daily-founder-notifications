@@ -307,6 +307,17 @@
       "article_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVdIdXpnbXVreDdXWmk3cW4wZVBBUnlTd2lKNEo4dVdrYThudVNpSnNMNkVPRGhCYkVwZUtIR0xVNVFlNkI0SWlHMmZ0UmNVRTU3WE5SSENnMUxhU0J1Y0Y2ZXJQZFpQZ1dyUEdTV3FZek1YOUotWlhwT3J2RmVreGZLNV9JRmRabHhjcHVZc2YwaENVY3RFd1YzRExqNjJfUU5zakN5VDlOVmRzR0p2ZzE3NHFyN19XOWR6aVNWNWNkdw?oc=5",
       "used_fallback": false,
       "message": "Wholesale company, Jetro Restaurant Depot, was acquired by Food-distribution company, Sysco, for $29.1 billion. Tap to read more."
+    },
+    {
+      "sent_at_et": "2026-12-21T22:06:44-05:00",
+      "deal_key": "sfr|french telcos consortium",
+      "target_name": "SFR",
+      "acquirer_name": "French telcos consortium",
+      "amount_usd_millions": 24000.0,
+      "announced_date": "2026-12-20",
+      "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaVhxdzZEVWZpaFNpN0xkbEZCVGxMNHVOYldLMVZpUk9BM3Vnc3R2Q1Z1MGxMdTdQSWFoUzRja3BpMXlNUzhCYjdLTWFMZzNueXFKSU92bGE1dnh1UndWZXBHeVh5QzRuTDdINVdVaHo5bzk5bnJOS3J4OS10ZzkxOEVNcHRLMXJDOEJaQnNtTFRfbW85Z1c1M1ZBZHhyY0F2YktQd3lNSHBqdjlSc3hxalJzTl9mVzl50gHKAUFVX3lxTE1JanFPYjlYbW9xZ0ktcFJ4ek10aWthNGJEMlpJdVJ4NVlROHctSk9vM0pNUVBqM3ZiZ3JhVnBjQVJlRWRxT3JUYjVNZ0d2ZTl5SXF6aUFHdUtPYjY3NVYyODc3UGZKMWFqeHBITUptcnhBc2JNRlZuc3gtaGVsLXUzd2ZhNzlaX3I0QVozLWl4YnZQNzQ1WGE4ajI4MDY0cllyZEhjTVM1SUNIbU9TOEJ0UFktY2lSSWRGQWRNaWpqSGs1empKRFFRYVE?oc=5",
+      "used_fallback": false,
+      "message": "Telecommunications company, SFR, was acquired by Telecommunications company, French telcos consortium, for $24 billion. Tap to read more."
     }
   ],
   "re_sent": [
@@ -570,7 +581,10 @@
     "829 garfield|jersey city",
     "chiron real estate medical office portfolio|bethesda",
     "13 ontario retail properties|various",
-    "waddell industrial park|phoenix"
+    "waddell industrial park|phoenix",
+    "telus leased mississauga warehouse|mississauga",
+    "valley view business park|las vegas",
+    "720 bay st|toronto"
   ],
   "skipped": [],
   "quiet_days": 0
