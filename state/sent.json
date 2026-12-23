@@ -584,7 +584,10 @@
     "waddell industrial park|phoenix",
     "telus leased mississauga warehouse|mississauga",
     "valley view business park|las vegas",
-    "720 bay st|toronto"
+    "720 bay st|toronto",
+    "san diego luxury multifamily community|san diego",
+    "nvidia leased san jose data center|san jose",
+    "l avenue office podium|montreal"
   ],
   "skipped": [],
   "quiet_days": 0
