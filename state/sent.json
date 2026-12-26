@@ -318,6 +318,17 @@
       "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaVhxdzZEVWZpaFNpN0xkbEZCVGxMNHVOYldLMVZpUk9BM3Vnc3R2Q1Z1MGxMdTdQSWFoUzRja3BpMXlNUzhCYjdLTWFMZzNueXFKSU92bGE1dnh1UndWZXBHeVh5QzRuTDdINVdVaHo5bzk5bnJOS3J4OS10ZzkxOEVNcHRLMXJDOEJaQnNtTFRfbW85Z1c1M1ZBZHhyY0F2YktQd3lNSHBqdjlSc3hxalJzTl9mVzl50gHKAUFVX3lxTE1JanFPYjlYbW9xZ0ktcFJ4ek10aWthNGJEMlpJdVJ4NVlROHctSk9vM0pNUVBqM3ZiZ3JhVnBjQVJlRWRxT3JUYjVNZ0d2ZTl5SXF6aUFHdUtPYjY3NVYyODc3UGZKMWFqeHBITUptcnhBc2JNRlZuc3gtaGVsLXUzd2ZhNzlaX3I0QVozLWl4YnZQNzQ1WGE4ajI4MDY0cllyZEhjTVM1SUNIbU9TOEJ0UFktY2lSSWRGQWRNaWpqSGs1empKRFFRYVE?oc=5",
       "used_fallback": false,
       "message": "Telecommunications company, SFR, was acquired by Telecommunications company, French telcos consortium, for $24 billion. Tap to read more."
+    },
+    {
+      "sent_at_et": "2026-12-25T21:15:44-05:00",
+      "deal_key": "imperial brands|altria and japan tobacco",
+      "target_name": "Imperial Brands",
+      "acquirer_name": "Altria and Japan Tobacco",
+      "amount_usd_millions": 38500.0,
+      "announced_date": "2026-12-24",
+      "article_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNVpORmVNdGNUZXk4VEM3ei1IbDk0cjNEU3VpOXJPdXRzdjFSdlBoQnZDOW42Ny1wSmRJbWM0MktTMERfX0VpQ3RsUF9MZTdQOWVycDJDbmlmdzl2dkV4U3BVRWZqRlRNU1JNNElyUFZmakdhTjJIb244TkRTTXNpNkVrdDJEOVg2dVJsVEctdG5raFlRMm5PeDEwYVIxZGJfdTBTSWg3cTduai1WVTFYWjZOR3ZEeTlRb0piV1Bmb0dxSGtKMEJTZWd3?oc=5",
+      "used_fallback": false,
+      "message": "Tobacco company, Imperial Brands, was acquired by Tobacco company, Altria and Japan Tobacco, for $38.5 billion. Tap to read more."
     }
   ],
   "re_sent": [
@@ -593,7 +604,10 @@
     "canfirst industrial portfolio|mississauga",
     "westland mall|hialeah",
     "boston multifamily asset|boston",
-    "sacramento area warehouse|sacramento"
+    "sacramento area warehouse|sacramento",
+    "fenway research building|boston",
+    "930 flushing avenue|new york",
+    "fairlane green retail center|allen park"
   ],
   "skipped": [],
   "quiet_days": 0
