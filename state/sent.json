@@ -329,6 +329,17 @@
       "article_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNVpORmVNdGNUZXk4VEM3ei1IbDk0cjNEU3VpOXJPdXRzdjFSdlBoQnZDOW42Ny1wSmRJbWM0MktTMERfX0VpQ3RsUF9MZTdQOWVycDJDbmlmdzl2dkV4U3BVRWZqRlRNU1JNNElyUFZmakdhTjJIb244TkRTTXNpNkVrdDJEOVg2dVJsVEctdG5raFlRMm5PeDEwYVIxZGJfdTBTSWg3cTduai1WVTFYWjZOR3ZEeTlRb0piV1Bmb0dxSGtKMEJTZWd3?oc=5",
       "used_fallback": false,
       "message": "Tobacco company, Imperial Brands, was acquired by Tobacco company, Altria and Japan Tobacco, for $38.5 billion. Tap to read more."
+    },
+    {
+      "sent_at_et": "2026-12-27T21:08:28-05:00",
+      "deal_key": "bvnk|mastercard",
+      "target_name": "BVNK",
+      "acquirer_name": "Mastercard",
+      "amount_usd_millions": 1800.0,
+      "announced_date": "2026-12-26",
+      "article_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbmpDSEN6UzBzeUpILVFoY2o5ME1wNWtBbjVudHRIc2N2RGhiOGVWNlRXMDJHTXVPWW1fZnpNMFgySGtnWnVEYS1yWURkaHJROWx6cEg4aU5rWG55SXdLckk2cEs1V1RJUlpQekIwX0l0UzlES3lfdFFfdmFjSWNGMzRQVC1iOHRHQkg2MDFseXVoclUyazJCbW1rRy04ckNiSEE?oc=5",
+      "used_fallback": false,
+      "message": "Fintech company, BVNK, was acquired by Fintech company, Mastercard, for $1.8 billion. Tap to read more."
     }
   ],
   "re_sent": [
@@ -610,7 +621,10 @@
     "fairlane green retail center|allen park",
     "220 central park south condo|new york",
     "downtown dadeland retail|miami",
-    "astoria tower|chicago"
+    "astoria tower|chicago",
+    "three building billerica industrial portfolio|billerica",
+    "97 unit luxury high rise|west new york",
+    "450 w belmont avenue|chicago"
   ],
   "skipped": [],
   "quiet_days": 0
