@@ -340,6 +340,17 @@
       "article_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbmpDSEN6UzBzeUpILVFoY2o5ME1wNWtBbjVudHRIc2N2RGhiOGVWNlRXMDJHTXVPWW1fZnpNMFgySGtnWnVEYS1yWURkaHJROWx6cEg4aU5rWG55SXdLckk2cEs1V1RJUlpQekIwX0l0UzlES3lfdFFfdmFjSWNGMzRQVC1iOHRHQkg2MDFseXVoclUyazJCbW1rRy04ckNiSEE?oc=5",
       "used_fallback": false,
       "message": "Fintech company, BVNK, was acquired by Fintech company, Mastercard, for $1.8 billion. Tap to read more."
+    },
+    {
+      "sent_at_et": "2026-12-30T21:22:13-05:00",
+      "deal_key": "usi|aon",
+      "target_name": "USI",
+      "acquirer_name": "Aon",
+      "amount_usd_millions": 17000.0,
+      "announced_date": "2026-12-29",
+      "article_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXNTV3RoaEJNRVJlYmtUcFhyQTV0YUFXdF9pYTZGOU12cnBmQW9KQXd0OU1WZDlDR0g3dG95VUdYRjJmSDF5cEg0RzJlaE4xUFpmOWJjOVRQWFJZZDJaaUNoeDhzaWdtek1jVkZBN3RwalU1dHRyeEEyQWpBVi1ZdnliVQ?oc=5",
+      "used_fallback": false,
+      "message": "Insurance company, USI, was acquired by Insurance company, Aon, for $17 billion. Tap to read more."
     }
   ],
   "re_sent": [
@@ -628,7 +639,10 @@
     "2 baltimore area apartment complexes|baltimore",
     "charlotte apartment complex|charlotte",
     "soho fashion boutique building|new york",
-    "canfirst mississauga industrial facility|mississauga"
+    "canfirst mississauga industrial facility|mississauga",
+    "atlanta area industrial portfolio|atlanta",
+    "sheraton grand chicago riverwalk|chicago",
+    "1350 i street nw|washington"
   ],
   "skipped": [],
   "quiet_days": 0
