@@ -351,6 +351,17 @@
       "article_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXNTV3RoaEJNRVJlYmtUcFhyQTV0YUFXdF9pYTZGOU12cnBmQW9KQXd0OU1WZDlDR0g3dG95VUdYRjJmSDF5cEg0RzJlaE4xUFpmOWJjOVRQWFJZZDJaaUNoeDhzaWdtek1jVkZBN3RwalU1dHRyeEEyQWpBVi1ZdnliVQ?oc=5",
       "used_fallback": false,
       "message": "Insurance company, USI, was acquired by Insurance company, Aon, for $17 billion. Tap to read more."
+    },
+    {
+      "sent_at_et": "2027-01-01T21:33:44-05:00",
+      "deal_key": "ollin biosciences|johnson johnson",
+      "target_name": "Ollin Biosciences",
+      "acquirer_name": "Johnson & Johnson",
+      "amount_usd_millions": 2200.0,
+      "announced_date": "2026-12-31",
+      "article_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVWtPSDE5OUdQeTlJMU5YN0Q1VVVVSVJaRUd6ZXRaeW1PQkducHBnTFFFdXZMYWtHd3BrZmk4am1CaERxY2hEQ1NWclJaczVKb1R6NUVnTDE5RFJtcHpZam9VMmQwRWthakphX0xYNkd3SnpPaVE2aTlBRHAwbTJDWmVNaWJQMENYTTI3VS00LWZoTVd6U0RYWFotVE81bkQ4dFl1ZEFVYU1HdUlMTjlVdUJjeUt6cXV3VTFtX09mY1NKdmlKUDQ3MHpyTkQxT3FkQjZOeEc5VlNnRTTSAeIBQVVfeXFMUE8tQk5naExfZzRwcVdRTUMyZHQ3RXFnOXl0c0xoczJEdTlNV0x2UlNXZnJNLVZKQ1AtZ1UtRlhjZXdFRm1DblhTVGxPREFBVy1iaTE5a1daWXJJR3h4dW9jalFDejNHZVdYcEdDbHAzUjJacldvQk9CaUg0NTJpdGZuUVlKajg4QVlmY0RidTBJdC1KOURHdm00bzJ5YzQxcUJkSmgxeDRzalFFVFpGMzdjM1Q2YUNtcjhSN3Z0WWs5R0d5RUFZV2hjQWFZQkZrUzIwMFNsTFhfV0JXSHg4NlRTZw?oc=5",
+      "used_fallback": false,
+      "message": "Biotech company, Ollin Biosciences, was acquired by Pharmaceutical company, Johnson & Johnson, for $2.2 billion. Tap to read more."
     }
   ],
   "re_sent": [
@@ -645,7 +656,10 @@
     "1350 i street nw|washington",
     "304k sf brooklyn warehouse|new york",
     "san jose apartment community|san jose",
-    "wells fargo center|portland"
+    "wells fargo center|portland",
+    "westfield topanga|los angeles",
+    "fox tower|portland",
+    "arizona industrial portfolio|phoenix"
   ],
   "skipped": [],
   "quiet_days": 0
